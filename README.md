@@ -1,6 +1,6 @@
 ## Hi, there I'm Albert👋
 
-I'm a Computer Science student at the Namibia University of Science and Technology (NUST) and a Software Developer Intern at Green Enterprise Solutions.
+I'm a Computer Science student at the Namibia University of Science and Technology (NUST).
 I'm passionate about software development, learning new technologies, and building solutions that solve real-world problems.
 I enjoy exploring different areas of development, working with APIs, databases, and developing applications that make everyday tasks easier.
 
